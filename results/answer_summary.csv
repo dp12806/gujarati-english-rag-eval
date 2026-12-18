@@ -1,0 +1,5 @@
+variant,lang,correct_score,faithful_score,n
+R1_vector,en,0.77,0.76,50
+R1_vector,gu,0.79,0.776,50
+R4_rerank,en,0.8,0.8,50
+R4_rerank,gu,0.78,0.76,50

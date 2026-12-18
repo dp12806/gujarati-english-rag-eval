@@ -1,0 +1,9 @@
+variant,lang,hit_at_k,mrr,hit_snippet,n
+R1_vector,en,1.0,0.975,0.9,40
+R1_vector,gu,1.0,0.981,0.9,40
+R2_hybrid,en,0.975,0.955,0.925,40
+R2_hybrid,gu,0.925,0.906,0.825,40
+R3_translate,en,0.975,0.955,0.925,40
+R3_translate,gu,0.925,0.863,0.825,40
+R4_rerank,en,1.0,0.983,0.95,40
+R4_rerank,gu,1.0,0.988,0.925,40

@@ -1,0 +1,6 @@
+variant,R1_vector,R1_vector,R4_rerank,R4_rerank
+lang,en,gu,en,gu
+type,,,,
+factual,0.767,0.283,0.817,0.217
+multihop,0.6,0.25,0.45,0.3
+unanswerable,0.5,0.4,0.4,0.1

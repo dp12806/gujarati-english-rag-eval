@@ -1,0 +1,5 @@
+variant,lang,judge,human,n
+R1_vector,en,0.77,0.68,50
+R1_vector,gu,0.79,0.3,50
+R4_rerank,en,0.8,0.66,50
+R4_rerank,gu,0.78,0.21,50

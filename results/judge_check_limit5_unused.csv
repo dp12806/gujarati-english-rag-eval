@@ -1,0 +1,52 @@
+id,lang,variant,question,gold_answer,answer,correct,human_correct
+q003,gu,R3_translate,પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) નું વાર્ષિક પ્રીમિયમ કેટલું છે?,Rs.436/- per annum per member (auto-debited in one instalment),"[doc::003] પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) નું વાર્ષિક પ્રીમિયમ છે 2/1000000, અને અનેક સ્થાનોમાં પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) નું પ્રીમિયમ છે 2/1000000. પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) નું પ્રીમિયમ છે 2/1000000 અને પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) નું પ્રીમિયમ છે 2/1000000 અને આ સ્થાનોમાં અનેક સ્થાનોમાં પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (P",partial,
+q003,gu,R1_vector,પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) નું વાર્ષિક પ્રીમિયમ કેટલું છે?,Rs.436/- per annum per member (auto-debited in one instalment),"પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) નું વાર્ષિક પ્રીમિયમ કાટલું છે:
+
+- જેને જોડાવવામાં આવે છે: 1000 રુપિયા
+- જેને જોડાવવામાં આવે છે: 500 રુપિયા
+- જેને જોડાવવામાં આવે છે: 300 રુપિયા
+- જેને જોડાવવામાં આવે છે: 200 રુપિયા
+
+અને જેને જોડાવવામાં આવે છે: 100 રુપિયા",yes,
+q004,en,R2_hybrid,What is the age limit to join PMJJBY?,18 to 50 years (bank/Post office account holders who consent to auto-debit),"[doc::014] The eligibility conditions for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) state that all Individual bank/ Post office account holders of the participating banks/ Post offices in the age group of 18 to 50 years, who give their consent to join / enable auto-debit, are entitled to join the scheme.",yes,
+q001,gu,R1_vector,PM કિસાન સન્માન નિધિ યોજનામાં પાત્ર ખેડૂત પરિવારને વર્ષે કેટલી નાણાંકીય સહાય મળે છે?,Rs. 6000/- per year per eligible farmer family,PM કિસાન સન્માન નિધિ યોજનામાં પાત્ર ખેડૂત પરિવારને વર્ષે કેટલી નાણાંકીય સહાય મળે છે 6000/- રુપયાં (Rs. 6000/-). આ સહાયતા પાત્ર ખેડૂત પરિવારોને વર્ષના મધ્યથી રાજકીય સહાયતા પણ પ્રદાન કરવામાં આવે છે.,yes,
+q002,en,R3_translate,What conditions must a farmer meet to receive PM-KISAN benefits?,"Land details seeded in the PM KISAN portal, bank account seeded with Aadhaar, and eKYC completed","To receive PM-KISAN benefits, a farmer must have their land details seeded in the PM KISAN portal, have a bank account seeded with Aadhaar, and eKYC (Know Your Customer) must be completed.",yes,
+q002,gu,R4_rerank,PM કિસાન યોજનાનો લાભ મેળવવા માટે ખેડૂતે કઈ શરતો પૂરી કરવી પડે?,"Land details seeded in the PM KISAN portal, bank account seeded with Aadhaar, and eKYC completed","PM કિસાન યોજનાનો લાભ મેળવવા માટે, ખેડૂતોને કેટલાક શરતો પૂરી કરવી પડે છે:
+
+1. ધિરાણની મર્યાદાઓ દૂર કરવી
+2. કૃષિ ઇનપુટ્સમાં રોકાણમાં વધારો કરવી
+3. કૃષિ જરૂરિયાતો અને શિક્ષણ, તબીબી, લગ્ન વગેરે જેવા અન્ય ખર્ચાઓને પૂર્ણ કરવી
+4. પીએમ કિસાન યોજના હેઠળ પ્રાપ્ત ભંડોળ તેમની જોખમ લેવી માટે મદદ કરવી
+
+આ શરતો ખેડૂતોને પીએમ કિસાન યોજના હેઠળ લાભ મેળવવા માટે મદદ કરે છે.",yes,
+q004,gu,R1_vector,પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં જોડાવા માટે ઉંમર મર્યાદા શું છે?,18 to 50 years (bank/Post office account holders who consent to auto-debit),પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં જોડાવા માટે ઉંમર મર્યાદા 70 વર્ષ અને તેથી વધુ છે.,yes,
+q002,en,R4_rerank,What conditions must a farmer meet to receive PM-KISAN benefits?,"Land details seeded in the PM KISAN portal, bank account seeded with Aadhaar, and eKYC completed","To receive PM-KISAN benefits, a farmer must have their land details seeded in the PM KISAN portal, have bank accounts seeded with Aadhaar, and eKYC must be completed.",yes,
+q003,en,R3_translate,What is the annual premium for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,Rs.436/- per annum per member (auto-debited in one instalment),"The annual premium for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) varies based on the month of enrolment. Here are the details:
+
+- For enrolment in September, October, and November, the pro rata premium is Rs. 342/-.
+- For enrolment in December, January, and February, the pro rata premium is Rs. 228/-.
+- For enrolment in March, April, and May, the pro rata premium is Rs. 114/-.
+
+The full annual premium is Rs. 436/-.
+
+NOT_FOUND",yes,
+q004,gu,R2_hybrid,પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં જોડાવા માટે ઉંમર મર્યાદા શું છે?,18 to 50 years (bank/Post office account holders who consent to auto-debit),"The press release doesn't specify the exact age requirement for joining the Pradhan Mantri Jeevan Jyoti Yojana (PMJJBY). It only mentions that this scheme aims to provide subsidized insurance to all citizens. Therefore, we cannot determine the age requirement from the given information.",yes,
+q004,en,R4_rerank,What is the age limit to join PMJJBY?,18 to 50 years (bank/Post office account holders who consent to auto-debit),"[doc::014] The eligibility conditions for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) state that all Individual bank/ Post office account holders of the participating banks/ Post offices in the age group of 18 to 50 years, who give their consent to join / enable auto-debit, are entitled to join the scheme.",yes,
+q005,en,R4_rerank,How much premium do I have to pay every year for Pradhan Mantri Suraksha Bima Yojana (PMSBY)?,Rs.20/- per annum per member,"For Pradhan Mantri Suraksha Bima Yojana (PMSBY), the premium to be paid every year is Rs. 20/- per annum per member. This premium will be deducted from the account holder's bank / Post office account through 'auto debit' facility in one instalment, as per the option given, at the time of enrolment under the scheme.",yes,
+q005,gu,R2_hybrid,પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે કેટલું પ્રીમિયમ ભરવું પડે?,Rs.20/- per annum per member,"The document does not specify the exact premium amount for the Pradhan Mantri Suraksha Bima Yojana (PMSBY). It only mentions that the scheme provides life cover for a year at a time, renewing annually. Therefore, I cannot provide a specific annual premium amount for PMSBY based on the given information.",yes,
+q001,en,R3_translate,How much annual financial assistance does an eligible farmer family get under PM-KISAN?,Rs. 6000/- per year per eligible farmer family,An eligible farmer family gets an annual financial assistance of Rs. 6000/- under PM-KISAN.,yes,
+q005,gu,R4_rerank,પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે કેટલું પ્રીમિયમ ભરવું પડે?,Rs.20/- per annum per member,પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે કેટલું પ્રીમિયમ ભરવું પડેલું નથી જેવી યોજનાઓ પર આપેલી છે. તેમાં પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજના (PMJJBY) માટે રૂ. 2 થી ઓછા પ્રીમિયમ ભરવું પડે છે. પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે પ્રીમિયમ ભરવું પડે છે કેટલું નથી જેવી યોજનાઓ પર આપેલી છે.,yes,
+q004,gu,R3_translate,પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં જોડાવા માટે ઉંમર મર્યાદા શું છે?,18 to 50 years (bank/Post office account holders who consent to auto-debit),પ્રધાનમંત્રી જીવન જ્યોતિ વીમા યોજનામાં જોડાવા માટે ઉંમર મર્યાદા 70 વર્ષ અને તેથી વધુ છે.,yes,
+q005,en,R3_translate,How much premium do I have to pay every year for Pradhan Mantri Suraksha Bima Yojana (PMSBY)?,Rs.20/- per annum per member,"For Pradhan Mantri Suraksha Bima Yojana (PMSBY), the minimal premium is less than Rs. 2/-. This information can be found in [jan_suraksha_en::003] and [jan_suraksha_en::016].",partial,
+q003,en,R1_vector,What is the annual premium for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,Rs.436/- per annum per member (auto-debited in one instalment),"The annual premium for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) varies based on the month of enrolment. Here are the details:
+
+- For enrolment in June, July, and August: Full Annual Premium of Rs.436/- is payable.
+- For enrolment in September, October, and November: pro rata premium of Rs. 342/- is payable.
+- For enrolment in December, January, and February: pro rata premium of Rs. 228/- is payable.
+- For enrolment in March, April, and May: pro rata premium of Rs. 114/- is payable.",yes,
+q005,gu,R1_vector,પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે કેટલું પ્રીમિયમ ભરવું પડે?,Rs.20/- per annum per member,પ્રધાનમંત્રી સુરક્ષા વીમા યોજના (PMSBY) માટે દર વર્ષે પ્રીમિયમ ભરવું પડે છે રૂ. 2 લાખ ચૂકવવા માટે. આ યોજનાનું પ્રીમિયમ મૂલ્ય અનેક કારણો પર વિશેષ વિશેષતા છે જે કહોવામાં આવે છે જે કેટલું પ્રીમિયમ ભરવું પડે છે અને કેટલું નોંધણી થશે. આ યોજનાનું પ્રીમિયમ મૂલ્ય અનેક કારણો પર વિશેષતા છે જે કેટલું પ્રીમિયમ ભરવું પડે છે અને કેટલું નોંધણી થશે. આ યોજનાનું પ્રીમ,yes,
+q002,en,R1_vector,What conditions must a farmer meet to receive PM-KISAN benefits?,"Land details seeded in the PM KISAN portal, bank account seeded with Aadhaar, and eKYC completed","A farmer must meet the following conditions to receive PM-KISAN benefits:
+
+1. Their land details must be seeded in the PM KISAN portal.
+2. They must have bank accounts seeded with Aadhaar.
+3. eKYC (Electronic KYC or Know Your Customer) must be completed.",yes,

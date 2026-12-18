@@ -1,0 +1,10 @@
+pandas
+numpy
+pyarrow
+pyyaml
+matplotlib
+pymupdf            # PDF text extraction
+beautifulsoup4     # HTML pages
+sentence-transformers   # bge-m3 embeddings + bge reranker (free, open)
+rank_bm25          # keyword search
+ollama             # free local LLM for answers / translation / judging

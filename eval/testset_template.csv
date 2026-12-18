@@ -1,0 +1,4 @@
+id,type,question_en,question_gu,gold_answer,gold_doc_id,gold_snippet
+q001,factual,"<English question about a scheme, e.g. eligibility age>","<same question in Gujarati>","<short correct answer from the document>","<file name without extension>","<a short exact phrase from the document that contains the answer>"
+q002,multihop,"<question needing two facts from the document(s)>","<same in Gujarati>","<answer>","<file name>","<phrase>"
+q003,unanswerable,"<question whose answer is NOT in any document>","<same in Gujarati>",NOT_FOUND,,

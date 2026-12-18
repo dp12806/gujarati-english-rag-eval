@@ -1,0 +1,20 @@
+data:
+  raw_dir: data/raw              # put PDFs / HTML / TXT files here
+  chunks_path: data/processed/chunks.parquet
+  index_dir: data/index
+chunking:
+  words_per_chunk: 200           # ~300-400 tokens
+  overlap_words: 40
+num_threads: 4   # tried 6 on 11 Dec 23:10: slower (~3.2 vs ~2.3 min/row) and CPU 65% vs 27%, so back to 4
+models:
+  embedder: BAAI/bge-m3          # multilingual, supports Gujarati
+  reranker: BAAI/bge-reranker-v2-m3
+  llm: qwen2.5:3b                # was qwen2.5:7b; 3b is already installed and lighter on the laptop
+  judge_llm: qwen2.5:3b
+retrieval:
+  top_k: 5
+  candidates: 20                 # how many to fetch before hybrid fusion / reranking
+eval:
+  testset: eval/testset.csv
+  variants: [R1_vector, R4_rerank]   # R2/R3 dropped for the answer run on 11 Dec (CPU time: ~14 h -> ~5 h);
+                                     # their retrieval rows stay in answers.csv / retrieval_summary.csv

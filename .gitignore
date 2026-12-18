@@ -1,0 +1,7 @@
+data/raw/*
+!data/raw/.gitkeep
+data/index/*
+!data/index/.gitkeep
+.env
+__pycache__/
+.venv/
