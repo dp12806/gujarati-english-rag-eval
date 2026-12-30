@@ -166,7 +166,7 @@ def test_error_analysis(answers: Path, results: Path):
                               "hit_doc": False}])
     assert len(select_failures(ret_only)) == 1
 
-    # pretend the student labelled some rows, then summarize
+    # pretend some rows were labelled, then summarize
     sheet.loc[0, "failure_category"] = "retrieval_miss"
     sheet.loc[1, "failure_category"] = "Hallucination "
     counts = count_categories(sheet)
